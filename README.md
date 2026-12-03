@@ -37,3 +37,7 @@ Pour mettre à jour `projects.json` avec les dépôts GitHub de `@Mrthomaslef` (
 ```bash
 python3 scripts/sync_projects.py
 ```
+
+## ➕ Ajouter une app (Marie)
+
+Bouton **＋ Ajouter** en haut du store : choisir une app du Tapp Store de Thomas ou coller n'importe quel lien (nom, emoji, catégorie). L'app apparaît aussitôt (épinglée en favori) et se retire avec 🗑. Les ajouts sont enregistrés sur l'appareil (`localStorage`, clé `mapp_store_custom_apps_v1`).

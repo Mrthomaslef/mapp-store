@@ -196,6 +196,15 @@
         <!-- Boutons Action Header : Surprise + Grille/Liste + Refresh -->
         <div class="flex items-center gap-1.5 md:gap-2 shrink-0">
           <button
+            onclick="openAddAppModal()"
+            title="Ajouter une app à mon Mapp Store"
+            class="px-2.5 md:px-3.5 py-2 md:py-2.5 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-400 hover:opacity-95 border border-pink-300/40 text-white text-xs font-extrabold transition active:scale-90 flex items-center gap-1.5 shadow-md"
+          >
+            <span class="text-sm leading-none">＋</span>
+            <span class="hidden sm:inline">Ajouter</span>
+          </button>
+
+          <button
             onclick="pickRandomApp()"
             title="Lancer une app au hasard !"
             class="px-2.5 md:px-3.5 py-2 md:py-2.5 rounded-2xl bg-gradient-to-br from-amber-400/20 to-pink-500/20 hover:from-amber-400/30 hover:to-pink-500/30 border border-amber-300/30 text-amber-200 text-xs font-extrabold transition active:scale-90 flex items-center gap-1.5 shadow-md"
@@ -352,9 +361,53 @@
     </div>
   </div>
 
+
+  <!-- MODALE « AJOUTER UNE APP » (Marie) -->
+  <div id="add-app-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-5 bg-slate-950/80 backdrop-blur-md" onclick="closeAddAppModal()">
+    <div class="w-full sm:max-w-lg max-h-[90dvh] rounded-t-3xl sm:rounded-3xl bg-[#120C24] border border-white/20 shadow-2xl flex flex-col overflow-hidden" style="padding-bottom: max(1rem, calc(var(--safe-bottom) + 0.75rem));" onclick="event.stopPropagation()">
+      <div class="px-4 pt-4 pb-3 flex items-center justify-between gap-3 border-b border-white/10">
+        <h2 class="font-fun text-base font-bold text-white">✨ Ajouter une app</h2>
+        <button onclick="closeAddAppModal()" class="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-purple-200 text-xs font-bold" title="Fermer">✕</button>
+      </div>
+      <div class="px-4 pt-3 flex gap-1.5">
+        <button id="add-tab-tapp" onclick="setAddAppTab('tapp')" class="flex-1 px-3 py-2 rounded-xl text-xs font-extrabold transition">🛍️ Apps de Thomas</button>
+        <button id="add-tab-link" onclick="setAddAppTab('link')" class="flex-1 px-3 py-2 rounded-xl text-xs font-extrabold transition">🔗 Un lien</button>
+      </div>
+      <div class="px-4 pt-3">
+        <label class="text-[11px] font-bold text-purple-200/70">Ranger dans</label>
+        <select id="add-app-category" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white text-base"></select>
+      </div>
+      <div id="add-pane-tapp" class="px-4 pt-3 flex-1 overflow-y-auto min-h-0">
+        <input id="add-tapp-search" oninput="renderTappCandidates()" type="search" placeholder="Chercher une app…" class="w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white text-base placeholder:text-purple-200/40" />
+        <div id="add-tapp-list" class="mt-3 space-y-2 pb-2"></div>
+      </div>
+      <form id="add-pane-link" class="px-4 pt-3 space-y-3 hidden" onsubmit="submitCustomLink(event)">
+        <div>
+          <label class="text-[11px] font-bold text-purple-200/70">Adresse du site</label>
+          <input id="add-link-url" type="url" inputmode="url" required placeholder="https://…" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white text-base placeholder:text-purple-200/40" />
+        </div>
+        <div class="flex gap-2">
+          <div class="w-20">
+            <label class="text-[11px] font-bold text-purple-200/70">Emoji</label>
+            <input id="add-link-emoji" maxlength="4" placeholder="💖" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white text-base text-center" />
+          </div>
+          <div class="flex-1">
+            <label class="text-[11px] font-bold text-purple-200/70">Nom</label>
+            <input id="add-link-title" required maxlength="40" placeholder="Ex. Doctolib" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white text-base placeholder:text-purple-200/40" />
+          </div>
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-purple-200/70">Petite description (facultatif)</label>
+          <input id="add-link-subtitle" maxlength="90" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/15 text-white text-base" />
+        </div>
+        <button type="submit" class="w-full py-3 rounded-2xl bg-gradient-to-r from-pink-500 to-amber-400 text-slate-950 font-fun font-bold text-sm active:scale-95 transition">Ajouter au Mapp Store</button>
+      </form>
+    </div>
+  </div>
+
   <script>
     const GITHUB_USERNAME = 'Mrthomaslef';
-    const CACHE_KEY = 'mapp_store_live_repos_cache_v28';
+    const CACHE_KEY = 'mapp_store_live_repos_cache_v29';
     const VIEW_MODE_KEY = 'mapp_store_view_mode_v1';
     const FAVS_V2_KEY = 'mapp_store_favorites_v3';
     const FAVS_STORAGE_KEY = 'mapp_store_favorites_v2';
@@ -1427,6 +1480,7 @@
           </a>
 
           <div class="flex items-center gap-1 md:gap-1.5 shrink-0">
+            ${p.isCustom ? `<button onclick="removeCustomApp(event, '${p.id}')" title="Retirer cette app" class="p-2 rounded-2xl bg-white/5 text-purple-200/50 hover:text-rose-300 text-sm leading-none">🗑</button>` : ''}
             <button
               onclick="toggleFavorite(event, '${p.id}')"
               title="${fav ? 'Retirer des favoris' : 'Épingler dans mes favoris'}"
@@ -1724,8 +1778,8 @@
         });
 
         if (syncedList.length > 0) {
-          projects = syncedList;
-          localStorage.setItem(CACHE_KEY, JSON.stringify(projects));
+          projects = withCustomApps(syncedList);
+          localStorage.setItem(CACHE_KEY, JSON.stringify(projects.filter(p => !p.isCustom)));
           renderTabs();
           renderFavoritesDock();
           renderProjects();
@@ -1757,7 +1811,7 @@
 
           Promise.allSettled(liveChecks).then(results => {
             if (results.some(r => r.status === 'fulfilled' && r.value)) {
-              localStorage.setItem(CACHE_KEY, JSON.stringify(projects));
+              localStorage.setItem(CACHE_KEY, JSON.stringify(projects.filter(p => !p.isCustom)));
               renderFavoritesDock();
               renderProjects();
             }
@@ -1895,6 +1949,190 @@
         }
       }, { passive: false });
     }
+
+
+    // --- APPS AJOUTÉES PAR MARIE (stockées sur l'appareil) ---
+    const CUSTOM_APPS_KEY = 'mapp_store_custom_apps_v1';
+    let addAppTab = 'tapp';
+    let tappCandidates = null;
+
+    function escHtml(v) {
+      return String(v == null ? '' : v).replace(/[&<>"'`]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;', '`': '&#96;' }[c]));
+    }
+    function safeHttpUrl(v) {
+      try {
+        const u = new URL(String(v || '').trim());
+        return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '';
+      } catch (_) { return ''; }
+    }
+    function readCustomApps() {
+      try {
+        const arr = JSON.parse(localStorage.getItem(CUSTOM_APPS_KEY) || '[]');
+        return Array.isArray(arr) ? arr.filter(a => a && /^[a-z0-9-]+$/.test(a.id || '') && safeHttpUrl(a.prodUrl)) : [];
+      } catch (_) { return []; }
+    }
+    function writeCustomApps(list) {
+      localStorage.setItem(CUSTOM_APPS_KEY, JSON.stringify(list));
+    }
+    function sanitizeCustomApp(a) {
+      const validCats = CATEGORIES.map(c => c.id);
+      return {
+        id: a.id,
+        title: escHtml(String(a.title || '').slice(0, 60)),
+        subtitle: escHtml(String(a.subtitle || 'Ajoutée par Marie 💖').slice(0, 140)),
+        category: validCats.includes(a.category) ? a.category : 'famille-quotidien',
+        emoji: escHtml(String(a.emoji || '💖').slice(0, 4)),
+        logoUrl: safeHttpUrl(a.logoUrl),
+        extraFallbacks: [],
+        logoFit: 'cover',
+        prodUrl: safeHttpUrl(a.prodUrl),
+        githubUrl: '',
+        pushedAt: a.addedAt || null,
+        isNew: false,
+        isCustom: true
+      };
+    }
+    function withCustomApps(list) {
+      const base = (list || []).filter(p => !p.isCustom);
+      const ids = new Set(base.map(p => String(p.id).toLowerCase()));
+      readCustomApps().forEach(a => {
+        if (!ids.has(a.id)) base.push(sanitizeCustomApp(a));
+      });
+      return base;
+    }
+    function refreshAfterCustomChange() {
+      projects = withCustomApps(projects);
+      renderTabs();
+      renderFavoritesDock();
+      renderProjects();
+    }
+    function addCustomApp(app) {
+      const list = readCustomApps().filter(a => a.id !== app.id);
+      list.push({ ...app, addedAt: new Date().toISOString() });
+      writeCustomApps(list);
+      if (!isFavorite(app.id)) {
+        favoriteList.push(app.id);
+        favoritesUpdatedAt = Date.now();
+        persistFavoritesLocally();
+      }
+      refreshAfterCustomChange();
+      if (navigator.vibrate) navigator.vibrate(12);
+    }
+    function removeCustomApp(event, id) {
+      if (event) { event.preventDefault(); event.stopPropagation(); }
+      const app = readCustomApps().find(a => a.id === id);
+      if (!app || !confirm(`Retirer « ${app.title} » du Mapp Store ?`)) return;
+      writeCustomApps(readCustomApps().filter(a => a.id !== id));
+      if (isFavorite(id)) {
+        favoriteList = favoriteList.filter(f => f !== id);
+        favoritesUpdatedAt = Date.now();
+        persistFavoritesLocally();
+      }
+      projects = projects.filter(p => p.id !== id);
+      refreshAfterCustomChange();
+    }
+
+    function openAddAppModal() {
+      const sel = document.getElementById('add-app-category');
+      sel.innerHTML = CATEGORIES.map(c => `<option value="${c.id}">${c.emoji} ${c.name}</option>`).join('');
+      sel.value = (activeCategory && CATEGORIES.some(c => c.id === activeCategory)) ? activeCategory : 'famille-quotidien';
+      const m = document.getElementById('add-app-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      setAddAppTab(addAppTab);
+    }
+    function closeAddAppModal() {
+      const m = document.getElementById('add-app-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+    function setAddAppTab(tab) {
+      addAppTab = tab;
+      const on = 'bg-pink-500 text-white', off = 'bg-white/5 text-purple-200/70';
+      document.getElementById('add-tab-tapp').className = `flex-1 px-3 py-2 rounded-xl text-xs font-extrabold transition ${tab === 'tapp' ? on : off}`;
+      document.getElementById('add-tab-link').className = `flex-1 px-3 py-2 rounded-xl text-xs font-extrabold transition ${tab === 'link' ? on : off}`;
+      document.getElementById('add-pane-tapp').classList.toggle('hidden', tab !== 'tapp');
+      document.getElementById('add-pane-link').classList.toggle('hidden', tab !== 'link');
+      if (tab === 'tapp') loadTappCandidates();
+    }
+    async function loadTappCandidates() {
+      const box = document.getElementById('add-tapp-list');
+      if (!tappCandidates) {
+        box.innerHTML = '<div class="text-center text-xs text-purple-200/60 py-6">Chargement des apps de Thomas…</div>';
+        try {
+          const res = await fetch(`https://mrthomaslef.github.io/allinone/projects.json?t=${Date.now()}`, { cache: 'no-store' });
+          const data = await res.json();
+          tappCandidates = (Array.isArray(data) ? data : []).filter(a => a && a.id && safeHttpUrl(a.prodUrl));
+        } catch (_) {
+          box.innerHTML = '<div class="text-center text-xs text-rose-300 py-6">Impossible de charger le Tapp Store. Vérifie la connexion, ou utilise l\'onglet « 🔗 Un lien ».</div>';
+          return;
+        }
+      }
+      renderTappCandidates();
+    }
+    function renderTappCandidates() {
+      const box = document.getElementById('add-tapp-list');
+      if (!tappCandidates) return;
+      const q = (document.getElementById('add-tapp-search').value || '').trim().toLowerCase();
+      const present = new Set(projects.map(p => String(p.id).toLowerCase()));
+      const items = tappCandidates.filter(a => !present.has(String(a.id).toLowerCase()) && !present.has('tapp-' + String(a.id).toLowerCase()))
+        .filter(a => !q || `${a.title} ${a.subtitle} ${a.id}`.toLowerCase().includes(q));
+      if (!items.length) {
+        box.innerHTML = '<div class="text-center text-xs text-purple-200/60 py-6">Toutes les apps de Thomas sont déjà dans ton store 🎉</div>';
+        return;
+      }
+      box.innerHTML = items.map((a, i) => `
+        <button onclick="addTappCandidate(${tappCandidates.indexOf(a)})" class="w-full text-left flex items-center gap-3 p-2.5 rounded-2xl bg-white/[0.04] hover:bg-white/10 border border-white/10 active:scale-[0.98] transition">
+          <span class="w-10 h-10 shrink-0 rounded-xl bg-slate-900 border border-white/15 overflow-hidden flex items-center justify-center text-lg">
+            ${safeHttpUrl(a.logoUrl) ? `<img src="${escHtml(safeHttpUrl(a.logoUrl))}" alt="" loading="lazy" class="w-full h-full object-cover" onerror="this.replaceWith(document.createTextNode('${escHtml(a.emoji || '✨')}'))">` : escHtml(a.emoji || '✨')}
+          </span>
+          <span class="min-w-0 flex-1">
+            <span class="block text-sm font-extrabold text-white truncate">${escHtml(a.title)}</span>
+            <span class="block text-[11px] text-purple-200/60 truncate">${escHtml(a.subtitle || '')}</span>
+          </span>
+          <span class="shrink-0 px-2.5 py-1 rounded-full bg-pink-500 text-white text-xs font-extrabold">＋</span>
+        </button>`).join('');
+    }
+    function addTappCandidate(idx) {
+      const a = tappCandidates && tappCandidates[idx];
+      if (!a) return;
+      const id = 'tapp-' + String(a.id).toLowerCase().replace(/[^a-z0-9-]/g, '-');
+      addCustomApp({
+        id,
+        title: String(a.title || a.id),
+        subtitle: String(a.subtitle || ''),
+        category: document.getElementById('add-app-category').value,
+        emoji: String(a.emoji || '✨'),
+        logoUrl: safeHttpUrl(a.logoUrl),
+        prodUrl: safeHttpUrl(a.prodUrl)
+      });
+      closeAddAppModal();
+    }
+    function submitCustomLink(event) {
+      event.preventDefault();
+      let raw = document.getElementById('add-link-url').value.trim();
+      if (raw && !/^https?:\/\//i.test(raw)) raw = 'https://' + raw;
+      const url = safeHttpUrl(raw);
+      const title = document.getElementById('add-link-title').value.trim();
+      if (!url || !title) { alert('Il faut une adresse valide et un nom 🙂'); return; }
+      const host = new URL(url).hostname;
+      const slug = (title.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'app').slice(0, 30);
+      addCustomApp({
+        id: `marie-${slug}-${Date.now().toString(36)}`,
+        title,
+        subtitle: document.getElementById('add-link-subtitle').value.trim() || host,
+        category: document.getElementById('add-app-category').value,
+        emoji: document.getElementById('add-link-emoji').value.trim() || '💖',
+        logoUrl: `https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`,
+        prodUrl: url
+      });
+      event.target.reset();
+      closeAddAppModal();
+    }
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAddAppModal();
+    });
+    projects = withCustomApps(projects);
 
     updateViewToggleIcon();
     renderTabs();
