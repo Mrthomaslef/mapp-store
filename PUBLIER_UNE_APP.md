@@ -1,4 +1,6 @@
-# 💖 Publier une app de Marie sur le Mapp Store — guide pour l'agent de Marie
+# 💖 Le Mapp Store est le store de Marie — guide pour son agent
+
+Marie est co-propriétaire de ce dépôt : son agent peut tout y modifier (design, catégories, fiches, `KNOWN_METADATA`, etc.), comme les agents de Thomas. Ce guide décrit juste le chemin le plus court pour publier une app.
 
 Le Mapp Store (https://mrthomaslef.github.io/mapp-store/) lit le fichier `apps-marie.json` de ce dépôt.
 Toute app qui y figure s'affiche chez Marie sur **tous ses appareils** (badge NEW pendant 7 jours).
@@ -25,5 +27,5 @@ Relancer la même commande (même `--title` ou `--id`) **met à jour** la fiche.
 Le script valide, commit et pousse. L'app apparaît ~1 min plus tard (tirer vers le bas pour rafraîchir).
 
 ## Règles
-- Ne modifier **que** `apps-marie.json` (via le script) dans ce dépôt : `index.html`, `projects.json` et le reste sont gérés par Thomas.
+- Toujours `git pull` avant de modifier (Thomas et ses agents travaillent aussi sur ce dépôt), puis commit + push.
 - Adresses en `https://` uniquement. Aucune donnée patient, aucun mot de passe ni clé dans une app publique.
