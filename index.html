@@ -226,7 +226,7 @@
           </button>
 
           <button
-            onclick="syncFromGitHub(true)"
+            onclick="syncFromGitHub(true).then(loadMarieApps)"
             title="Actualiser depuis GitHub"
             class="p-2.5 md:px-3.5 md:py-2.5 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-rose-200 transition active:scale-90 flex items-center gap-1.5"
           >
@@ -407,7 +407,7 @@
 
   <script>
     const GITHUB_USERNAME = 'Mrthomaslef';
-    const CACHE_KEY = 'mapp_store_live_repos_cache_v29';
+    const CACHE_KEY = 'mapp_store_live_repos_cache_v30';
     const VIEW_MODE_KEY = 'mapp_store_view_mode_v1';
     const FAVS_V2_KEY = 'mapp_store_favorites_v3';
     const FAVS_STORAGE_KEY = 'mapp_store_favorites_v2';
@@ -1779,7 +1779,7 @@
 
         if (syncedList.length > 0) {
           projects = withCustomApps(syncedList);
-          localStorage.setItem(CACHE_KEY, JSON.stringify(projects.filter(p => !p.isCustom)));
+          localStorage.setItem(CACHE_KEY, JSON.stringify(projects.filter(p => !p.isCustom && !p.isMarie)));
           renderTabs();
           renderFavoritesDock();
           renderProjects();
@@ -1811,7 +1811,7 @@
 
           Promise.allSettled(liveChecks).then(results => {
             if (results.some(r => r.status === 'fulfilled' && r.value)) {
-              localStorage.setItem(CACHE_KEY, JSON.stringify(projects.filter(p => !p.isCustom)));
+              localStorage.setItem(CACHE_KEY, JSON.stringify(projects.filter(p => !p.isCustom && !p.isMarie)));
               renderFavoritesDock();
               renderProjects();
             }
@@ -1907,6 +1907,7 @@
           if (navigator.vibrate) navigator.vibrate(12);
 
           await syncFromGitHub(true);
+          await loadMarieApps();
 
           ptrLabel.textContent = 'Mapp Store à jour ! 💖';
           ptrSpinner.classList.remove('animate-spin');
@@ -1992,9 +1993,28 @@
         isCustom: true
       };
     }
+    // Apps publiées par l'agent de Marie (apps-marie.json dans le dépôt, partagées sur tous ses appareils)
+    const MARIE_PUBLISHED_KEY = 'mapp_store_marie_published_v1';
+    let marieApps = (() => { try { const a = JSON.parse(localStorage.getItem(MARIE_PUBLISHED_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (_) { return []; } })();
+    async function loadMarieApps() {
+      try {
+        const res = await fetch(`./apps-marie.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (!Array.isArray(data)) return;
+        marieApps = data.filter(a => a && /^[a-z0-9-]+$/.test(a.id || '') && safeHttpUrl(a.prodUrl));
+        localStorage.setItem(MARIE_PUBLISHED_KEY, JSON.stringify(marieApps));
+        refreshAfterCustomChange();
+      } catch (_) {}
+    }
     function withCustomApps(list) {
-      const base = (list || []).filter(p => !p.isCustom);
+      const base = (list || []).filter(p => !p.isCustom && !p.isMarie);
       const ids = new Set(base.map(p => String(p.id).toLowerCase()));
+      marieApps.forEach(a => {
+        if (ids.has(a.id)) return;
+        ids.add(a.id);
+        base.push({ ...sanitizeCustomApp({ ...a, addedAt: a.updatedAt }), isCustom: false, isMarie: true, isNew: a.updatedAt && (Date.now() - Date.parse(a.updatedAt) < 7 * 864e5), githubUrl: safeHttpUrl(a.githubUrl) });
+      });
       readCustomApps().forEach(a => {
         if (!ids.has(a.id)) base.push(sanitizeCustomApp(a));
       });
@@ -2140,12 +2160,12 @@
     renderProjects();
     initPullToRefresh();
     syncFavoritesEverywhere();
-    syncFromGitHub(false);
+    syncFromGitHub(false).then(loadMarieApps);
 
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'visible') {
         syncFavoritesEverywhere();
-        syncFromGitHub(false);
+        syncFromGitHub(false).then(loadMarieApps);
       }
     });
   </script>
