@@ -61,5 +61,6 @@ Ces règles sont extraites chaque nuit des inputs et corrections de Thomas. **Ap
 
 
 
+
 ## 💖 Le store de Marie — elle y contribue directement
 Marie (et son agent T3/Claude sur sa session du Mac mini) est co-propriétaire de ce dépôt et peut tout modifier. Toujours `git pull` avant de travailler. Raccourci pour publier une app : voir `PUBLIER_UNE_APP.md`. Ses apps vivent dans `apps-marie.json` (écrit par `scripts/publier_app_marie.py`), fusionné dans le store par `index.html` (`loadMarieApps`). Ne jamais écraser ce fichier depuis `sync_projects.py`.
