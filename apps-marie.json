@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "marie-gardes-sau",
+    "title": "Gardes SAU",
+    "subtitle": "Désidératas et planning de garde (accès réservé)",
+    "category": "pediatrie-clinique",
+    "emoji": "📅",
+    "logoUrl": "https://marieparizot.github.io/gardes-sau-trs/apple-touch-icon.png",
+    "prodUrl": "https://marieparizot.github.io/gardes-sau-trs/",
+    "githubUrl": "",
+    "updatedAt": "2026-12-08T10:22:33Z"
+  }
+]
