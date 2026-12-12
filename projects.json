@@ -8,7 +8,7 @@
     "logoUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/assets/icon.svg?v=2",
     "prodUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/",
     "githubUrl": "https://github.com/Mrthomaslef/allinone/tree/main/film-et-serie",
-    "pushedAt": "2026-12-11T04:23:16Z"
+    "pushedAt": "2026-12-11T23:01:53Z"
   },
   {
     "id": "babyphone",
@@ -19,7 +19,18 @@
     "logoUrl": "https://mrthomaslef.github.io/mapp-store/assets/babyphone-icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/ayn-thor/babyphone/",
     "githubUrl": "https://github.com/Mrthomaslef/ayn-thor/tree/main/babyphone",
-    "pushedAt": "2026-12-11T04:23:16Z"
+    "pushedAt": "2026-12-11T23:01:53Z"
+  },
+  {
+    "id": "idees-design",
+    "title": "Idees Design",
+    "subtitle": "Carnet d'idées de design — objets, déco, impression 3D",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/idees-design/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/idees-design/",
+    "githubUrl": "https://github.com/Mrthomaslef/idees-design",
+    "pushedAt": "2026-12-11T23:01:53Z"
   },
   {
     "id": "marches-predictifs",
@@ -30,7 +41,7 @@
     "logoUrl": "https://mrthomaslef.github.io/marches-predictifs/apple-touch-icon.png",
     "prodUrl": "https://mrthomaslef.github.io/marches-predictifs/",
     "githubUrl": "https://github.com/Mrthomaslef/marches-predictifs",
-    "pushedAt": "2026-12-11T04:23:16Z"
+    "pushedAt": "2026-12-11T21:55:58Z"
   },
   {
     "id": "recherche-d-appartement",
@@ -41,7 +52,7 @@
     "logoUrl": "https://mrthomaslef.github.io/recherche-d-appartement/assets/icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/recherche-d-appartement/?v=4",
     "githubUrl": "https://github.com/Mrthomaslef/recherche-d-appartement",
-    "pushedAt": "2026-12-11T04:15:51Z"
+    "pushedAt": "2026-12-11T18:00:29Z"
   },
   {
     "id": "ayn-thor",
