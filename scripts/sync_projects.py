@@ -164,6 +164,13 @@ KNOWN_METADATA = {
         "emoji": "🎉",
         "logoUrl": "https://mrthomaslef.github.io/quiz-trentenaires/apple-touch-icon.png",
     },
+    "duel-musical": {
+        "title": "Duel Musical — Soirée Tubes",
+        "subtitle": "Tournoi de tubes pour les soirées : 2 clips s'affrontent, on vote jusqu'au tube de la soirée (castable iPhone → TV)",
+        "category": "emile-loisirs",
+        "emoji": "🎤",
+        "logoUrl": "assets/duel-musical-icon.png",
+    },
     "monopoly": {
         "title": "Jolly Roger's — Monopoly 3D",
         "subtitle": "Jeu de plateau Monopoly 3D des Caraïbes (Batailles navales, Îles & Trésors)",
