@@ -35,6 +35,7 @@ EXCLUDED_REPOS = {
     "colistrack",
     "forestia-mobile",
     "holidamn",
+    "suivi-etudes",
 }
 
 KNOWN_METADATA = {
