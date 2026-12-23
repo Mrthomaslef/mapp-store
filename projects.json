@@ -8,7 +8,7 @@
     "logoUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/assets/icon.svg?v=2",
     "prodUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/",
     "githubUrl": "https://github.com/Mrthomaslef/allinone/tree/main/film-et-serie",
-    "pushedAt": "2026-12-23T01:20:35Z"
+    "pushedAt": "2026-12-23T04:22:10Z"
   },
   {
     "id": "babyphone",
@@ -19,7 +19,139 @@
     "logoUrl": "https://mrthomaslef.github.io/mapp-store/assets/babyphone-icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/ayn-thor/babyphone/",
     "githubUrl": "https://github.com/Mrthomaslef/ayn-thor/tree/main/babyphone",
-    "pushedAt": "2026-12-23T01:20:35Z"
+    "pushedAt": "2026-12-23T04:22:10Z"
+  },
+  {
+    "id": "assistante-maternelle",
+    "title": "AssMat — Paie & Pajemploi",
+    "subtitle": "Calculateur de salaire, présence d'Émile chez Mabrouka, congés & fiche de paie",
+    "category": "famille-quotidien",
+    "emoji": "👶",
+    "logoUrl": "https://mrthomaslef.github.io/assistante-maternelle/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/assistante-maternelle/",
+    "githubUrl": "https://github.com/Mrthomaslef/assistante-maternelle",
+    "pushedAt": "2026-12-23T04:22:10Z"
+  },
+  {
+    "id": "quiz-trentenaires",
+    "title": "QUIZ du 7TER",
+    "subtitle": "Grand Quiz Show multijoueur (2 couples / 4 joueurs)",
+    "category": "emile-loisirs",
+    "emoji": "🎉",
+    "logoUrl": "https://mrthomaslef.github.io/quiz-trentenaires/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/quiz-trentenaires/",
+    "githubUrl": "https://github.com/Mrthomaslef/quiz-trentenaires",
+    "pushedAt": "2026-12-23T04:22:06Z"
+  },
+  {
+    "id": "pocket-tcg-family",
+    "title": "milTCG — Pocket Family",
+    "subtitle": "Ouverture de boosters & collection de cartes personnalisées en famille",
+    "category": "emile-loisirs",
+    "emoji": "🃏",
+    "logoUrl": "https://mrthomaslef.github.io/pocket-tcg-family/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/pocket-tcg-family/",
+    "githubUrl": "https://github.com/Mrthomaslef/pocket-tcg-family",
+    "pushedAt": "2026-12-23T04:22:03Z"
+  },
+  {
+    "id": "voyages-voyages",
+    "title": "Voyages • Voyages — Hub & Cartes",
+    "subtitle": "Cartes Avantage SNCF & Air France Week-End+ (Marie & Thomas), Vacances & Guichet Express",
+    "category": "famille-quotidien",
+    "emoji": "✈️",
+    "logoUrl": "https://mrthomaslef.github.io/voyages-voyages/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/voyages-voyages/",
+    "githubUrl": "https://github.com/Mrthomaslef/voyages-voyages",
+    "pushedAt": "2026-12-23T04:21:56Z"
+  },
+  {
+    "id": "restaurant",
+    "title": "Resto en Amoureux — Marie & Thomas",
+    "subtitle": "Créneaux libres M&T + Émile chez les grands-parents & Réservation auto",
+    "category": "famille-quotidien",
+    "emoji": "🍷",
+    "logoUrl": "https://mrthomaslef.github.io/restaurant/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/restaurant/",
+    "githubUrl": "https://github.com/Mrthomaslef/restaurant",
+    "pushedAt": "2026-12-23T04:21:54Z"
+  },
+  {
+    "id": "quiz-pokemon",
+    "title": "PokéQuiz — Attrape-les tous !",
+    "subtitle": "Quiz interactif pour apprendre les noms des Pokémon (Générations 1 à 3)",
+    "category": "emile-loisirs",
+    "emoji": "⚡",
+    "logoUrl": "https://mrthomaslef.github.io/quiz-pokemon/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/quiz-pokemon/",
+    "githubUrl": "https://github.com/Mrthomaslef/quiz-pokemon",
+    "pushedAt": "2026-12-23T04:21:52Z"
+  },
+  {
+    "id": "photo-famille",
+    "title": "Album Famille Fontenay — WhatsApp",
+    "subtitle": "1 432 photos de famille classées par thème (Émile, Étretat/Yport/Corse, Ski, Fêtes & Messages)",
+    "category": "famille-quotidien",
+    "emoji": "📸",
+    "logoUrl": "https://mrthomaslef.github.io/photo-famille/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/photo-famille/",
+    "githubUrl": "https://github.com/Mrthomaslef/photo-famille",
+    "pushedAt": "2026-12-23T04:21:47Z"
+  },
+  {
+    "id": "peintretcg",
+    "title": "Peintretcg",
+    "subtitle": "Peintre TCG — boosters de chefs-d'œuvre pour réviser l'histoire de l'art",
+    "category": "emile-loisirs",
+    "emoji": "🦕",
+    "logoUrl": "https://mrthomaslef.github.io/peintretcg/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/peintretcg/",
+    "githubUrl": "https://github.com/Mrthomaslef/peintretcg",
+    "pushedAt": "2026-12-23T04:21:45Z"
+  },
+  {
+    "id": "monopoly",
+    "title": "Jolly Roger's — Monopoly 3D",
+    "subtitle": "Jeu de plateau Monopoly 3D des Caraïbes (Batailles navales, Îles & Trésors)",
+    "category": "emile-loisirs",
+    "emoji": "🏴‍☠️",
+    "logoUrl": "https://mrthomaslef.github.io/monopoly/assets/pirate_logo.png",
+    "prodUrl": "https://mrthomaslef.github.io/monopoly/",
+    "githubUrl": "https://github.com/Mrthomaslef/monopoly",
+    "pushedAt": "2026-12-23T04:21:41Z"
+  },
+  {
+    "id": "microbio",
+    "title": "Microbio — Pancarte microbiologique",
+    "subtitle": "Coller le bilan Orbis → pancarte claire jour par jour (biologie, hémocultures, ECBU, dépistages) · portage BMR/BHRe, comparateur d'antibiogrammes, charges virales & synthèse CRH · 100 % local",
+    "category": "pediatrie-clinique",
+    "emoji": "🧫",
+    "logoUrl": "assets/microbio-icon.svg?v=1",
+    "prodUrl": "https://mrthomaslef.github.io/microbio/",
+    "githubUrl": "https://github.com/Mrthomaslef/microbio",
+    "pushedAt": "2026-12-23T04:21:38Z"
+  },
+  {
+    "id": "biblio-marie",
+    "title": "BiblioMarie — Infectiologie pédiatrique",
+    "subtitle": "Le Carnet de Marie — veille bibliographique pédiatrie & infectiologie, résumés en français",
+    "category": "pediatrie-clinique",
+    "emoji": "🧸",
+    "logoUrl": "https://mrthomaslef.github.io/biblio-marie/assets/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/biblio-marie/",
+    "githubUrl": "https://github.com/Mrthomaslef/biblio-marie",
+    "pushedAt": "2026-12-23T04:21:26Z"
+  },
+  {
+    "id": "ayn-thor",
+    "title": "Ayn Thor",
+    "subtitle": "AYN Thor Remote Studio — Contrôle ADB Live, Écran à distance & Synchronisation GamingSSD (Mac mini)",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
+    "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
+    "pushedAt": "2026-12-23T04:21:24Z"
   },
   {
     "id": "marches-predictifs",
@@ -44,39 +176,6 @@
     "pushedAt": "2026-12-22T18:00:44Z"
   },
   {
-    "id": "assistante-maternelle",
-    "title": "AssMat — Paie & Pajemploi",
-    "subtitle": "Calculateur de salaire, présence d'Émile chez Mabrouka, congés & fiche de paie",
-    "category": "famille-quotidien",
-    "emoji": "👶",
-    "logoUrl": "https://mrthomaslef.github.io/assistante-maternelle/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/assistante-maternelle/",
-    "githubUrl": "https://github.com/Mrthomaslef/assistante-maternelle",
-    "pushedAt": "2026-12-22T02:31:44Z"
-  },
-  {
-    "id": "microbio",
-    "title": "Microbio — Pancarte microbiologique",
-    "subtitle": "Coller le bilan Orbis → pancarte claire jour par jour (biologie, hémocultures, ECBU, dépistages) · portage BMR/BHRe, comparateur d'antibiogrammes, charges virales & synthèse CRH · 100 % local",
-    "category": "pediatrie-clinique",
-    "emoji": "🧫",
-    "logoUrl": "assets/microbio-icon.svg?v=1",
-    "prodUrl": "https://mrthomaslef.github.io/microbio/",
-    "githubUrl": "https://github.com/Mrthomaslef/microbio",
-    "pushedAt": "2026-12-22T02:31:02Z"
-  },
-  {
-    "id": "ayn-thor",
-    "title": "Ayn Thor",
-    "subtitle": "AYN Thor Remote Studio — Contrôle ADB Live, Écran à distance & Synchronisation GamingSSD (Mac mini)",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
-    "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
-    "pushedAt": "2026-12-22T02:00:38Z"
-  },
-  {
     "id": "bestrepo",
     "title": "Bestrepo",
     "subtitle": "Les dépôts GitHub les plus étoilés, classés par centre d'intérêt, et comment s'en servir",
@@ -88,17 +187,6 @@
     "pushedAt": "2026-12-21T12:29:04Z"
   },
   {
-    "id": "pocket-tcg-family",
-    "title": "milTCG — Pocket Family",
-    "subtitle": "Ouverture de boosters & collection de cartes personnalisées en famille",
-    "category": "emile-loisirs",
-    "emoji": "🃏",
-    "logoUrl": "https://mrthomaslef.github.io/pocket-tcg-family/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/pocket-tcg-family/",
-    "githubUrl": "https://github.com/Mrthomaslef/pocket-tcg-family",
-    "pushedAt": "2026-12-20T02:31:55Z"
-  },
-  {
     "id": "agenda-famille",
     "title": "Agenda Famille — Marie & Thomas",
     "subtitle": "Planning partagé, gardes, relais Émile & indisponibilités à la maison",
@@ -108,17 +196,6 @@
     "prodUrl": "https://mrthomaslef.github.io/agenda-famille/",
     "githubUrl": "https://github.com/Mrthomaslef/agenda-famille",
     "pushedAt": "2026-12-17T19:02:46Z"
-  },
-  {
-    "id": "voyages-voyages",
-    "title": "Voyages • Voyages — Hub & Cartes",
-    "subtitle": "Cartes Avantage SNCF & Air France Week-End+ (Marie & Thomas), Vacances & Guichet Express",
-    "category": "famille-quotidien",
-    "emoji": "✈️",
-    "logoUrl": "https://mrthomaslef.github.io/voyages-voyages/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/voyages-voyages/",
-    "githubUrl": "https://github.com/Mrthomaslef/voyages-voyages",
-    "pushedAt": "2026-12-14T07:26:23Z"
   },
   {
     "id": "duel-musical",
@@ -165,17 +242,6 @@
     "pushedAt": "2026-12-01T21:46:44Z"
   },
   {
-    "id": "photo-famille",
-    "title": "Album Famille Fontenay — WhatsApp",
-    "subtitle": "1 432 photos de famille classées par thème (Émile, Étretat/Yport/Corse, Ski, Fêtes & Messages)",
-    "category": "famille-quotidien",
-    "emoji": "📸",
-    "logoUrl": "https://mrthomaslef.github.io/photo-famille/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/photo-famille/",
-    "githubUrl": "https://github.com/Mrthomaslef/photo-famille",
-    "pushedAt": "2026-12-01T06:23:59Z"
-  },
-  {
     "id": "assurance",
     "title": "AssurImpôts & Contrats — Marie & Thomas",
     "subtitle": "Coffre chiffré : assurances, impôts & contrats de la famille — accès par phrase de passe",
@@ -185,17 +251,6 @@
     "prodUrl": "https://mrthomaslef.github.io/assurance/",
     "githubUrl": "https://github.com/Mrthomaslef/assurance",
     "pushedAt": "2026-11-29T10:22:39Z"
-  },
-  {
-    "id": "biblio-marie",
-    "title": "BiblioMarie — Infectiologie pédiatrique",
-    "subtitle": "Le Carnet de Marie — veille bibliographique pédiatrie & infectiologie, résumés en français",
-    "category": "pediatrie-clinique",
-    "emoji": "🧸",
-    "logoUrl": "https://mrthomaslef.github.io/biblio-marie/assets/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/biblio-marie/",
-    "githubUrl": "https://github.com/Mrthomaslef/biblio-marie",
-    "pushedAt": "2026-11-27T02:53:03Z"
   },
   {
     "id": "lecteur-bd",
@@ -218,17 +273,6 @@
     "prodUrl": "https://mrthomaslef.github.io/achats-recurrents/",
     "githubUrl": "https://github.com/Mrthomaslef/achats-recurrents",
     "pushedAt": "2026-11-24T20:10:08Z"
-  },
-  {
-    "id": "peintretcg",
-    "title": "Peintretcg",
-    "subtitle": "Peintre TCG — boosters de chefs-d'œuvre pour réviser l'histoire de l'art",
-    "category": "emile-loisirs",
-    "emoji": "🦕",
-    "logoUrl": "https://mrthomaslef.github.io/peintretcg/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/peintretcg/",
-    "githubUrl": "https://github.com/Mrthomaslef/peintretcg",
-    "pushedAt": "2026-11-24T20:08:40Z"
   },
   {
     "id": "respire",
@@ -286,28 +330,6 @@
     "pushedAt": "2026-11-17T06:23:14Z"
   },
   {
-    "id": "quiz-trentenaires",
-    "title": "QUIZ du 7TER",
-    "subtitle": "Grand Quiz Show multijoueur (2 couples / 4 joueurs)",
-    "category": "emile-loisirs",
-    "emoji": "🎉",
-    "logoUrl": "https://mrthomaslef.github.io/quiz-trentenaires/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/quiz-trentenaires/",
-    "githubUrl": "https://github.com/Mrthomaslef/quiz-trentenaires",
-    "pushedAt": "2026-11-10T21:45:00Z"
-  },
-  {
-    "id": "restaurant",
-    "title": "Resto en Amoureux — Marie & Thomas",
-    "subtitle": "Créneaux libres M&T + Émile chez les grands-parents & Réservation auto",
-    "category": "famille-quotidien",
-    "emoji": "🍷",
-    "logoUrl": "https://mrthomaslef.github.io/restaurant/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/restaurant/",
-    "githubUrl": "https://github.com/Mrthomaslef/restaurant",
-    "pushedAt": "2026-11-10T14:54:18Z"
-  },
-  {
     "id": "pdf-master",
     "title": "PDF Master — Lecteur & Éditeur PDF",
     "subtitle": "Lire, remplir, signer, surligner, tamponner et fusionner n'importe quel PDF sur téléphone ou ordinateur (100% local)",
@@ -317,28 +339,6 @@
     "prodUrl": "https://mrthomaslef.github.io/pdf-master/",
     "githubUrl": "https://github.com/Mrthomaslef/pdf-master",
     "pushedAt": "2026-11-06T22:44:28Z"
-  },
-  {
-    "id": "quiz-pokemon",
-    "title": "PokéQuiz — Attrape-les tous !",
-    "subtitle": "Quiz interactif pour apprendre les noms des Pokémon (Générations 1 à 3)",
-    "category": "emile-loisirs",
-    "emoji": "⚡",
-    "logoUrl": "https://mrthomaslef.github.io/quiz-pokemon/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/quiz-pokemon/",
-    "githubUrl": "https://github.com/Mrthomaslef/quiz-pokemon",
-    "pushedAt": "2026-11-06T06:31:19Z"
-  },
-  {
-    "id": "monopoly",
-    "title": "Jolly Roger's — Monopoly 3D",
-    "subtitle": "Jeu de plateau Monopoly 3D des Caraïbes (Batailles navales, Îles & Trésors)",
-    "category": "emile-loisirs",
-    "emoji": "🏴‍☠️",
-    "logoUrl": "https://mrthomaslef.github.io/monopoly/assets/pirate_logo.png",
-    "prodUrl": "https://mrthomaslef.github.io/monopoly/",
-    "githubUrl": "https://github.com/Mrthomaslef/monopoly",
-    "pushedAt": "2026-11-06T06:31:16Z"
   },
   {
     "id": "dinociel-app-educative",
