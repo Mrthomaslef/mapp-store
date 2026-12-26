@@ -22,7 +22,7 @@ python3 scripts/publier_app_marie.py \
   --emoji "🧸" --category pediatrie-clinique \
   --github "https://github.com/<login>/<repo>"
 ```
-Catégories : `pediatrie-clinique` (🧸 Pédiatrie & Infectio) · `famille-quotidien` (🏡 Famille & Quotidien) · `emile-loisirs` (🦕 Émile & Jeux).
+Catégories : `pediatrie-clinique` (🧸 Pédiatrie & Infectio) · `famille-quotidien` (🏡 Famille & Quotidien) · `emile-loisirs` (🦕 Enfants & Jeux).
 Relancer la même commande (même `--title` ou `--id`) **met à jour** la fiche. Retirer : `--retirer marie-<id>`.
 Le script valide, commit et pousse. L'app apparaît ~1 min plus tard (tirer vers le bas pour rafraîchir).
 
