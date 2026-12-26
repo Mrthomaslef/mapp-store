@@ -8,7 +8,7 @@
     "logoUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/assets/icon.svg?v=2",
     "prodUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/",
     "githubUrl": "https://github.com/Mrthomaslef/allinone/tree/main/film-et-serie",
-    "pushedAt": "2026-12-25T02:33:42Z"
+    "pushedAt": "2026-12-26T02:57:12Z"
   },
   {
     "id": "babyphone",
@@ -19,7 +19,73 @@
     "logoUrl": "https://mrthomaslef.github.io/mapp-store/assets/babyphone-icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/ayn-thor/babyphone/",
     "githubUrl": "https://github.com/Mrthomaslef/ayn-thor/tree/main/babyphone",
-    "pushedAt": "2026-12-25T02:33:42Z"
+    "pushedAt": "2026-12-26T02:57:12Z"
+  },
+  {
+    "id": "marches-predictifs",
+    "title": "Marches Predictifs",
+    "subtitle": "Application familiale en production",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/marches-predictifs/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/marches-predictifs/",
+    "githubUrl": "https://github.com/Mrthomaslef/marches-predictifs",
+    "pushedAt": "2026-12-26T02:57:12Z"
+  },
+  {
+    "id": "quiz-trentenaires",
+    "title": "QUIZ du 7TER",
+    "subtitle": "Grand Quiz Show multijoueur (2 couples / 4 joueurs)",
+    "category": "emile-loisirs",
+    "emoji": "🎉",
+    "logoUrl": "https://mrthomaslef.github.io/quiz-trentenaires/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/quiz-trentenaires/",
+    "githubUrl": "https://github.com/Mrthomaslef/quiz-trentenaires",
+    "pushedAt": "2026-12-26T02:35:14Z"
+  },
+  {
+    "id": "recherche-d-appartement",
+    "title": "Appart côté Bois — Notre futur appart",
+    "subtitle": "Toutes les annonces 12e côté bois, Saint-Mandé, Vincennes côté château & Charenton, mises à jour 2×/jour · Carte datée, toutes les photos en galerie, favoris & candidature en 1 bouton (profil Marie ou Thomas)",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/recherche-d-appartement/assets/icon.svg?v=1",
+    "prodUrl": "https://mrthomaslef.github.io/recherche-d-appartement/?v=4",
+    "githubUrl": "https://github.com/Mrthomaslef/recherche-d-appartement",
+    "pushedAt": "2026-12-26T01:30:51Z"
+  },
+  {
+    "id": "assistante-maternelle",
+    "title": "AssMat — Paie & Pajemploi",
+    "subtitle": "Calculateur de salaire, présence d'Émile chez Mabrouka, congés & fiche de paie",
+    "category": "famille-quotidien",
+    "emoji": "👶",
+    "logoUrl": "https://mrthomaslef.github.io/assistante-maternelle/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/assistante-maternelle/",
+    "githubUrl": "https://github.com/Mrthomaslef/assistante-maternelle",
+    "pushedAt": "2026-12-25T19:19:36Z"
+  },
+  {
+    "id": "achats-recurrents",
+    "title": "Achats récurrents Amazon",
+    "subtitle": "Lait, couches, Kérastase… commandés automatiquement — décoche pour annuler",
+    "category": "famille-quotidien",
+    "emoji": "🛒",
+    "logoUrl": "https://mrthomaslef.github.io/achats-recurrents/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/achats-recurrents/",
+    "githubUrl": "https://github.com/Mrthomaslef/achats-recurrents",
+    "pushedAt": "2026-12-25T09:12:26Z"
+  },
+  {
+    "id": "ayn-thor",
+    "title": "Ayn Thor",
+    "subtitle": "AYN Thor Remote Studio — Contrôle ADB Live, Écran à distance & Synchronisation GamingSSD (Mac mini)",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
+    "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
+    "pushedAt": "2026-12-25T05:32:16Z"
   },
   {
     "id": "voyages-voyages",
@@ -31,39 +97,6 @@
     "prodUrl": "https://mrthomaslef.github.io/voyages-voyages/",
     "githubUrl": "https://github.com/Mrthomaslef/voyages-voyages",
     "pushedAt": "2026-12-25T02:33:42Z"
-  },
-  {
-    "id": "marches-predictifs",
-    "title": "Marches Predictifs",
-    "subtitle": "Application familiale en production",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/marches-predictifs/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/marches-predictifs/",
-    "githubUrl": "https://github.com/Mrthomaslef/marches-predictifs",
-    "pushedAt": "2026-12-25T02:31:46Z"
-  },
-  {
-    "id": "recherche-d-appartement",
-    "title": "Appart côté Bois — Notre futur appart",
-    "subtitle": "Toutes les annonces 12e côté bois, Saint-Mandé, Vincennes côté château & Charenton, mises à jour 2×/jour · Carte datée, toutes les photos en galerie, favoris & candidature en 1 bouton (profil Marie ou Thomas)",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/recherche-d-appartement/assets/icon.svg?v=1",
-    "prodUrl": "https://mrthomaslef.github.io/recherche-d-appartement/?v=4",
-    "githubUrl": "https://github.com/Mrthomaslef/recherche-d-appartement",
-    "pushedAt": "2026-12-24T18:00:35Z"
-  },
-  {
-    "id": "ayn-thor",
-    "title": "Ayn Thor",
-    "subtitle": "AYN Thor Remote Studio — Contrôle ADB Live, Écran à distance & Synchronisation GamingSSD (Mac mini)",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
-    "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
-    "pushedAt": "2026-12-24T06:16:21Z"
   },
   {
     "id": "assurance",
@@ -97,28 +130,6 @@
     "prodUrl": "https://mrthomaslef.github.io/idees-design/",
     "githubUrl": "https://github.com/Mrthomaslef/idees-design",
     "pushedAt": "2026-12-23T08:34:26Z"
-  },
-  {
-    "id": "assistante-maternelle",
-    "title": "AssMat — Paie & Pajemploi",
-    "subtitle": "Calculateur de salaire, présence d'Émile chez Mabrouka, congés & fiche de paie",
-    "category": "famille-quotidien",
-    "emoji": "👶",
-    "logoUrl": "https://mrthomaslef.github.io/assistante-maternelle/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/assistante-maternelle/",
-    "githubUrl": "https://github.com/Mrthomaslef/assistante-maternelle",
-    "pushedAt": "2026-12-23T04:22:10Z"
-  },
-  {
-    "id": "quiz-trentenaires",
-    "title": "QUIZ du 7TER",
-    "subtitle": "Grand Quiz Show multijoueur (2 couples / 4 joueurs)",
-    "category": "emile-loisirs",
-    "emoji": "🎉",
-    "logoUrl": "https://mrthomaslef.github.io/quiz-trentenaires/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/quiz-trentenaires/",
-    "githubUrl": "https://github.com/Mrthomaslef/quiz-trentenaires",
-    "pushedAt": "2026-12-23T04:22:06Z"
   },
   {
     "id": "pocket-tcg-family",
@@ -262,17 +273,6 @@
     "prodUrl": "https://mrthomaslef.github.io/lecteur-bd/",
     "githubUrl": "https://github.com/Mrthomaslef/lecteur-bd",
     "pushedAt": "2026-11-27T02:35:12Z"
-  },
-  {
-    "id": "achats-recurrents",
-    "title": "Achats récurrents Amazon",
-    "subtitle": "Lait, couches, Kérastase… commandés automatiquement — décoche pour annuler",
-    "category": "famille-quotidien",
-    "emoji": "🛒",
-    "logoUrl": "https://mrthomaslef.github.io/achats-recurrents/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/achats-recurrents/",
-    "githubUrl": "https://github.com/Mrthomaslef/achats-recurrents",
-    "pushedAt": "2026-11-24T20:10:08Z"
   },
   {
     "id": "respire",
