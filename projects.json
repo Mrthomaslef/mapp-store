@@ -8,18 +8,95 @@
     "logoUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/assets/icon.svg?v=2",
     "prodUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/",
     "githubUrl": "https://github.com/Mrthomaslef/allinone/tree/main/film-et-serie",
-    "pushedAt": "2026-12-26T02:57:12Z"
+    "pushedAt": "2026-12-26T07:08:30Z"
   },
   {
     "id": "babyphone",
     "title": "BabyPhone — AYN Thor ↔ iPhone",
-    "subtitle": "Babyphone pour Émile : l'AYN Thor écoute la chambre, l'iPhone (Thomas & Marie) entend en direct · alerte pleurs, parler à bébé, veilleuse, mode nuit écran noir · Wi-Fi ou 4G",
+    "subtitle": "Babyphone : l'AYN Thor écoute la chambre, l'iPhone entend en direct · alerte pleurs, parler à bébé, veilleuse, mode nuit écran noir · Wi-Fi ou 4G",
     "category": "emile-loisirs",
     "emoji": "👶",
     "logoUrl": "https://mrthomaslef.github.io/mapp-store/assets/babyphone-icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/ayn-thor/babyphone/",
     "githubUrl": "https://github.com/Mrthomaslef/ayn-thor/tree/main/babyphone",
-    "pushedAt": "2026-12-26T02:57:12Z"
+    "pushedAt": "2026-12-26T07:08:30Z"
+  },
+  {
+    "id": "agenda-famille",
+    "title": "Agenda Famille",
+    "subtitle": "Agenda partagé (accès protégé)",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/agenda-famille/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/agenda-famille/",
+    "githubUrl": "https://github.com/Mrthomaslef/agenda-famille",
+    "pushedAt": "2026-12-26T07:08:30Z"
+  },
+  {
+    "id": "achats-recurrents",
+    "title": "Achats récurrents Amazon",
+    "subtitle": "Lait, couches, Kérastase… commandés automatiquement — décoche pour annuler",
+    "category": "famille-quotidien",
+    "emoji": "🛒",
+    "logoUrl": "https://mrthomaslef.github.io/achats-recurrents/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/achats-recurrents/",
+    "githubUrl": "https://github.com/Mrthomaslef/achats-recurrents",
+    "pushedAt": "2026-12-26T07:07:47Z"
+  },
+  {
+    "id": "assistante-maternelle",
+    "title": "AssMat — Paie & Pajemploi",
+    "subtitle": "Calculateur de salaire, feuille de présence, congés & fiche de paie",
+    "category": "famille-quotidien",
+    "emoji": "👶",
+    "logoUrl": "https://mrthomaslef.github.io/assistante-maternelle/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/assistante-maternelle/",
+    "githubUrl": "https://github.com/Mrthomaslef/assistante-maternelle",
+    "pushedAt": "2026-12-26T07:07:44Z"
+  },
+  {
+    "id": "restaurant",
+    "title": "Resto & Ciné",
+    "subtitle": "Restaurants, cinéma et réservation (accès protégé)",
+    "category": "famille-quotidien",
+    "emoji": "🍷",
+    "logoUrl": "https://mrthomaslef.github.io/restaurant/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/restaurant/",
+    "githubUrl": "https://github.com/Mrthomaslef/restaurant",
+    "pushedAt": "2026-12-26T07:04:44Z"
+  },
+  {
+    "id": "voyages-voyages",
+    "title": "Voyages • Voyages — Hub & Cartes",
+    "subtitle": "Cartes de réduction, voyages et billets (accès protégé)",
+    "category": "famille-quotidien",
+    "emoji": "✈️",
+    "logoUrl": "https://mrthomaslef.github.io/voyages-voyages/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/voyages-voyages/",
+    "githubUrl": "https://github.com/Mrthomaslef/voyages-voyages",
+    "pushedAt": "2026-12-26T07:01:25Z"
+  },
+  {
+    "id": "ayn-thor",
+    "title": "Ayn Thor",
+    "subtitle": "AYN Thor Remote Studio — Contrôle ADB Live, Écran à distance & Synchronisation GamingSSD (Mac mini)",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
+    "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
+    "pushedAt": "2026-12-26T06:56:25Z"
+  },
+  {
+    "id": "assurance",
+    "title": "AssurImpôts & Contrats",
+    "subtitle": "Coffre chiffré : assurances, impôts & contrats de la famille — accès par phrase de passe",
+    "category": "famille-quotidien",
+    "emoji": "🛡️",
+    "logoUrl": "https://mrthomaslef.github.io/assurance/icon.svg?v=2",
+    "prodUrl": "https://mrthomaslef.github.io/assurance/",
+    "githubUrl": "https://github.com/Mrthomaslef/assurance",
+    "pushedAt": "2026-12-26T06:56:05Z"
   },
   {
     "id": "marches-predictifs",
@@ -46,79 +123,13 @@
   {
     "id": "recherche-d-appartement",
     "title": "Appart côté Bois — Notre futur appart",
-    "subtitle": "Toutes les annonces 12e côté bois, Saint-Mandé, Vincennes côté château & Charenton, mises à jour 2×/jour · Carte datée, toutes les photos en galerie, favoris & candidature en 1 bouton (profil Marie ou Thomas)",
+    "subtitle": "Annonces de location mises à jour 2×/jour · Carte datée, galerie de photos, favoris & candidature en 1 bouton",
     "category": "famille-quotidien",
     "emoji": "🏡",
     "logoUrl": "https://mrthomaslef.github.io/recherche-d-appartement/assets/icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/recherche-d-appartement/?v=4",
     "githubUrl": "https://github.com/Mrthomaslef/recherche-d-appartement",
     "pushedAt": "2026-12-26T01:30:51Z"
-  },
-  {
-    "id": "assistante-maternelle",
-    "title": "AssMat — Paie & Pajemploi",
-    "subtitle": "Calculateur de salaire, présence d'Émile chez Mabrouka, congés & fiche de paie",
-    "category": "famille-quotidien",
-    "emoji": "👶",
-    "logoUrl": "https://mrthomaslef.github.io/assistante-maternelle/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/assistante-maternelle/",
-    "githubUrl": "https://github.com/Mrthomaslef/assistante-maternelle",
-    "pushedAt": "2026-12-25T19:19:36Z"
-  },
-  {
-    "id": "achats-recurrents",
-    "title": "Achats récurrents Amazon",
-    "subtitle": "Lait, couches, Kérastase… commandés automatiquement — décoche pour annuler",
-    "category": "famille-quotidien",
-    "emoji": "🛒",
-    "logoUrl": "https://mrthomaslef.github.io/achats-recurrents/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/achats-recurrents/",
-    "githubUrl": "https://github.com/Mrthomaslef/achats-recurrents",
-    "pushedAt": "2026-12-25T09:12:26Z"
-  },
-  {
-    "id": "ayn-thor",
-    "title": "Ayn Thor",
-    "subtitle": "AYN Thor Remote Studio — Contrôle ADB Live, Écran à distance & Synchronisation GamingSSD (Mac mini)",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
-    "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
-    "pushedAt": "2026-12-25T05:32:16Z"
-  },
-  {
-    "id": "voyages-voyages",
-    "title": "Voyages • Voyages — Hub & Cartes",
-    "subtitle": "Cartes Avantage SNCF & Air France Week-End+ (Marie & Thomas), Vacances & Guichet Express",
-    "category": "famille-quotidien",
-    "emoji": "✈️",
-    "logoUrl": "https://mrthomaslef.github.io/voyages-voyages/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/voyages-voyages/",
-    "githubUrl": "https://github.com/Mrthomaslef/voyages-voyages",
-    "pushedAt": "2026-12-25T02:33:42Z"
-  },
-  {
-    "id": "assurance",
-    "title": "AssurImpôts & Contrats — Marie & Thomas",
-    "subtitle": "Coffre chiffré : assurances, impôts & contrats de la famille — accès par phrase de passe",
-    "category": "famille-quotidien",
-    "emoji": "🛡️",
-    "logoUrl": "https://mrthomaslef.github.io/assurance/icon.svg?v=2",
-    "prodUrl": "https://mrthomaslef.github.io/assurance/",
-    "githubUrl": "https://github.com/Mrthomaslef/assurance",
-    "pushedAt": "2026-12-24T06:15:05Z"
-  },
-  {
-    "id": "agenda-famille",
-    "title": "Agenda Famille — Marie & Thomas",
-    "subtitle": "Planning partagé, gardes, relais Émile & indisponibilités à la maison",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/agenda-famille/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/agenda-famille/",
-    "githubUrl": "https://github.com/Mrthomaslef/agenda-famille",
-    "pushedAt": "2026-12-23T21:23:26Z"
   },
   {
     "id": "idees-design",
@@ -143,17 +154,6 @@
     "pushedAt": "2026-12-23T04:22:03Z"
   },
   {
-    "id": "restaurant",
-    "title": "Resto en Amoureux — Marie & Thomas",
-    "subtitle": "Créneaux libres M&T + Émile chez les grands-parents & Réservation auto",
-    "category": "famille-quotidien",
-    "emoji": "🍷",
-    "logoUrl": "https://mrthomaslef.github.io/restaurant/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/restaurant/",
-    "githubUrl": "https://github.com/Mrthomaslef/restaurant",
-    "pushedAt": "2026-12-23T04:21:54Z"
-  },
-  {
     "id": "quiz-pokemon",
     "title": "PokéQuiz — Attrape-les tous !",
     "subtitle": "Quiz interactif pour apprendre les noms des Pokémon (Générations 1 à 3)",
@@ -166,8 +166,8 @@
   },
   {
     "id": "photo-famille",
-    "title": "Album Famille Fontenay — WhatsApp",
-    "subtitle": "1 432 photos de famille classées par thème (Émile, Étretat/Yport/Corse, Ski, Fêtes & Messages)",
+    "title": "Album Famille",
+    "subtitle": "Photos de famille classées par thème (accès protégé)",
     "category": "famille-quotidien",
     "emoji": "📸",
     "logoUrl": "https://mrthomaslef.github.io/photo-famille/apple-touch-icon.png",
@@ -343,7 +343,7 @@
   {
     "id": "dinociel-app-educative",
     "title": "DinoCiel — Petit Dino",
-    "subtitle": "App éducative interactive pour Émile (3 ans) avec Petit Dino animé",
+    "subtitle": "App éducative interactive pour les petits, avec Petit Dino animé",
     "category": "emile-loisirs",
     "emoji": "🦕",
     "logoUrl": "https://mrthomaslef.github.io/dinociel-app-educative/assets/dino-emotion-happy.jpg",
