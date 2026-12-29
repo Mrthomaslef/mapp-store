@@ -8,7 +8,7 @@
     "logoUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/assets/icon.svg?v=2",
     "prodUrl": "https://mrthomaslef.github.io/allinone/film-et-serie/",
     "githubUrl": "https://github.com/Mrthomaslef/allinone/tree/main/film-et-serie",
-    "pushedAt": "2026-12-27T23:47:57Z"
+    "pushedAt": "2026-12-29T02:33:35Z"
   },
   {
     "id": "babyphone",
@@ -19,7 +19,29 @@
     "logoUrl": "https://mrthomaslef.github.io/mapp-store/assets/babyphone-icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/ayn-thor/babyphone/",
     "githubUrl": "https://github.com/Mrthomaslef/ayn-thor/tree/main/babyphone",
-    "pushedAt": "2026-12-27T23:47:57Z"
+    "pushedAt": "2026-12-29T02:33:35Z"
+  },
+  {
+    "id": "quiz-pokemon",
+    "title": "PokéQuiz — Attrape-les tous !",
+    "subtitle": "Quiz interactif pour apprendre les noms des Pokémon (Générations 1 à 3)",
+    "category": "emile-loisirs",
+    "emoji": "⚡",
+    "logoUrl": "https://mrthomaslef.github.io/quiz-pokemon/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/quiz-pokemon/",
+    "githubUrl": "https://github.com/Mrthomaslef/quiz-pokemon",
+    "pushedAt": "2026-12-29T02:33:35Z"
+  },
+  {
+    "id": "pdf-master",
+    "title": "PDF Master — Lecteur & Éditeur PDF",
+    "subtitle": "Lire, remplir, signer, surligner, tamponner et fusionner n'importe quel PDF sur téléphone ou ordinateur (100% local)",
+    "category": "famille-quotidien",
+    "emoji": "📄",
+    "logoUrl": "https://mrthomaslef.github.io/pdf-master/assets/icon.svg",
+    "prodUrl": "https://mrthomaslef.github.io/pdf-master/",
+    "githubUrl": "https://github.com/Mrthomaslef/pdf-master",
+    "pushedAt": "2026-12-29T02:33:28Z"
   },
   {
     "id": "marches-predictifs",
@@ -30,7 +52,7 @@
     "logoUrl": "https://mrthomaslef.github.io/marches-predictifs/apple-touch-icon.png",
     "prodUrl": "https://mrthomaslef.github.io/marches-predictifs/",
     "githubUrl": "https://github.com/Mrthomaslef/marches-predictifs",
-    "pushedAt": "2026-12-27T23:47:57Z"
+    "pushedAt": "2026-12-29T01:04:52Z"
   },
   {
     "id": "recherche-d-appartement",
@@ -41,7 +63,7 @@
     "logoUrl": "https://mrthomaslef.github.io/recherche-d-appartement/assets/icon.svg?v=1",
     "prodUrl": "https://mrthomaslef.github.io/recherche-d-appartement/?v=4",
     "githubUrl": "https://github.com/Mrthomaslef/recherche-d-appartement",
-    "pushedAt": "2026-12-27T18:00:32Z"
+    "pushedAt": "2026-12-28T21:14:49Z"
   },
   {
     "id": "restaurant",
@@ -52,7 +74,18 @@
     "logoUrl": "https://mrthomaslef.github.io/restaurant/assets/icon.svg",
     "prodUrl": "https://mrthomaslef.github.io/restaurant/",
     "githubUrl": "https://github.com/Mrthomaslef/restaurant",
-    "pushedAt": "2026-12-27T13:09:24Z"
+    "pushedAt": "2026-12-28T16:30:37Z"
+  },
+  {
+    "id": "bestrepo",
+    "title": "Bestrepo",
+    "subtitle": "Les dépôts GitHub les plus étoilés, classés par centre d'intérêt, et comment s'en servir",
+    "category": "famille-quotidien",
+    "emoji": "🏡",
+    "logoUrl": "https://mrthomaslef.github.io/bestrepo/apple-touch-icon.png",
+    "prodUrl": "https://mrthomaslef.github.io/bestrepo/",
+    "githubUrl": "https://github.com/Mrthomaslef/bestrepo",
+    "pushedAt": "2026-12-28T13:47:57Z"
   },
   {
     "id": "ayn-thor",
@@ -63,7 +96,7 @@
     "logoUrl": "https://mrthomaslef.github.io/ayn-thor/apple-touch-icon.png",
     "prodUrl": "https://mrthomaslef.github.io/ayn-thor/",
     "githubUrl": "https://github.com/Mrthomaslef/ayn-thor",
-    "pushedAt": "2026-12-27T09:01:46Z"
+    "pushedAt": "2026-12-28T05:31:05Z"
   },
   {
     "id": "assurance",
@@ -143,17 +176,6 @@
     "pushedAt": "2026-12-26T07:36:12Z"
   },
   {
-    "id": "bestrepo",
-    "title": "Bestrepo",
-    "subtitle": "Les dépôts GitHub les plus étoilés, classés par centre d'intérêt, et comment s'en servir",
-    "category": "famille-quotidien",
-    "emoji": "🏡",
-    "logoUrl": "https://mrthomaslef.github.io/bestrepo/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/bestrepo/",
-    "githubUrl": "https://github.com/Mrthomaslef/bestrepo",
-    "pushedAt": "2026-12-26T07:16:15Z"
-  },
-  {
     "id": "photo-famille",
     "title": "Album Famille",
     "subtitle": "Photos de famille classées par thème (accès protégé)",
@@ -185,17 +207,6 @@
     "prodUrl": "https://mrthomaslef.github.io/idees-design/",
     "githubUrl": "https://github.com/Mrthomaslef/idees-design",
     "pushedAt": "2026-12-23T08:34:26Z"
-  },
-  {
-    "id": "quiz-pokemon",
-    "title": "PokéQuiz — Attrape-les tous !",
-    "subtitle": "Quiz interactif pour apprendre les noms des Pokémon (Générations 1 à 3)",
-    "category": "emile-loisirs",
-    "emoji": "⚡",
-    "logoUrl": "https://mrthomaslef.github.io/quiz-pokemon/apple-touch-icon.png",
-    "prodUrl": "https://mrthomaslef.github.io/quiz-pokemon/",
-    "githubUrl": "https://github.com/Mrthomaslef/quiz-pokemon",
-    "pushedAt": "2026-12-23T04:21:52Z"
   },
   {
     "id": "peintretcg",
@@ -339,17 +350,6 @@
     "prodUrl": "https://mrthomaslef.github.io/allinone/anatomie-quiz/",
     "githubUrl": "https://github.com/Mrthomaslef/anatomie-quiz",
     "pushedAt": "2026-11-17T06:23:14Z"
-  },
-  {
-    "id": "pdf-master",
-    "title": "PDF Master — Lecteur & Éditeur PDF",
-    "subtitle": "Lire, remplir, signer, surligner, tamponner et fusionner n'importe quel PDF sur téléphone ou ordinateur (100% local)",
-    "category": "famille-quotidien",
-    "emoji": "📄",
-    "logoUrl": "https://mrthomaslef.github.io/pdf-master/assets/icon.svg",
-    "prodUrl": "https://mrthomaslef.github.io/pdf-master/",
-    "githubUrl": "https://github.com/Mrthomaslef/pdf-master",
-    "pushedAt": "2026-11-06T22:44:28Z"
   },
   {
     "id": "dinociel-app-educative",
